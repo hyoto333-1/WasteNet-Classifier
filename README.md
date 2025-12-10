@@ -72,4 +72,3 @@ hasil sedikit bias ke label organik karena jumlah data label organik lebih banya
 
 ## Catatan
 - Pastikan dataset terstruktur dengan benar.
-- Simpan backup dari README.md sebelum melakukan modifikasi.
